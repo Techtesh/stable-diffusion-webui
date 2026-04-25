@@ -6,6 +6,7 @@ A web interface for Stable Diffusion, implemented using Gradio library.
 ## This fork
 
 - [Influencers to generate](INFLUENCERS.md)
+- [Run locally](LOCAL_SETUP.md)
 
 ## Features
 [Detailed feature showcase with images](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features):
